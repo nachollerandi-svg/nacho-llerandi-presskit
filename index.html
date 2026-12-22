@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nacho Llerandi</title>
+<meta name="claude:search" content="Presskit web de un DJ y productor de música electrónica, oscuro y editorial, con retrato grande, tipografía condensada y detalles en verde. Se recorren fechas, lanzamientos, sets en video, bio, fotos, Instagram y una sección de material de prensa. Funciona como EPK o sitio oficial de artista.">
+<meta name="description" content="Nacho Llerandi — DJ y productor de house, tech house y minimal deep tech desde Bahía Blanca, Argentina. Sets, música, bio, prensa y booking.">
+<meta property="og:title" content="Nacho Llerandi — DJ / Producer">
+<meta property="og:description" content="House · Tech house · Minimal deep tech. From Bahía Blanca, Argentina.">
+<meta property="og:image" content="assets/img/img_1764.jpg">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Principal">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Nacho Llerandi, inicio"><img src="assets/img/logo-horizontal.png" alt="Nacho Llerandi"></a>
+    <div class="links">
+      <a href="#sets">Live sets</a>
+      <a href="#media">Media</a>
+      <a href="#musica"><span lang="es">Música</span><span lang="en">Music</span></a>
+      <a href="#bio">Bio</a>
+      <a href="#fechas"><span lang="es">Fechas</span><span lang="en">Dates</span></a>
+      <a href="#promotores"><span lang="es">Prensa</span><span lang="en">Press</span></a>
+    </div>
+    <div class="side">
+      <button class="lang" aria-label="Cambiar idioma / Switch language"><span lang="es">EN</span><span lang="en">ES</span></button>
+      <a class="lnk" href="#booking">Booking <span class="ar">↗</span></a>
+      <button class="mb" aria-expanded="false" aria-controls="ov">Menu <span><i></i><i></i></span></button>
+    </div>
+  </div>
+</nav>
+<div class="ov" id="ov">
+  <a href="#sets">Live sets</a>
+  <a href="#media">Media</a>
+  <a href="#instagram">Instagram</a>
+  <a href="#musica"><span lang="es">Música</span><span lang="en">Music</span></a>
+  <a href="#bio">Bio</a>
+  <a href="#fechas"><span lang="es">Fechas</span><span lang="en">Dates</span></a>
+  <a href="#promotores"><span lang="es">Prensa</span><span lang="en">Press</span></a>
+  <a href="#booking">Booking</a>
+</div>
+
+<style>
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;background:#0b0b0a}
+.hero .ph{position:absolute;inset:0;will-change:transform,opacity}
+.hero .ph img{position:absolute;left:50%;top:0;height:100%;width:auto;max-width:none;transform:translateX(-50%);animation:hz 2.6s var(--ease) both;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);object-position:50% 20%}
+@keyframes hz{from{opacity:0;scale:1.1}to{opacity:1;scale:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,.5),transparent 22%,transparent 60%,#0b0b0a 98%);pointer-events:none}
+.hero .name{position:absolute;z-index:2;left:0;right:0;top:57%;transform:translateY(-40%);text-align:center;pointer-events:none}
+.hero h1{font-size:clamp(78px,min(21vw,30svh),330px);line-height:.82;color:var(--acc);will-change:transform,opacity}
+.hero h1 .l{display:block;overflow:hidden;padding:.03em 0}
+.hero h1 .l>span{display:block;animation:up 1.5s var(--ease) both;will-change:transform}
+.hero h1 .l+.l>span{animation-delay:.12s}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.hero .meta{position:absolute;z-index:2;left:0;right:0;bottom:0;max-width:1180px;margin:0 auto;padding:0 max(20px,5vw) clamp(26px,3.5vw,40px);display:flex;justify-content:space-between;align-items:end;gap:20px;font-size:13.5px;color:#c9c8c2;animation:fd 1.6s .6s var(--ease) both}
+@keyframes fd{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .soc{display:flex;gap:18px}
+.hero .soc a{color:var(--ink)}
+.hero .soc a:hover{color:var(--acc)}
+.hero .scroll{position:absolute;z-index:2;left:50%;bottom:22px;width:1px;height:46px;background:var(--line);overflow:hidden}
+.hero .scroll::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--ink);animation:sc 2.2s var(--ease) infinite}
+@keyframes sc{to{top:110%}}
+@media(max-width:700px){.hero .ph img{width:100%;object-fit:cover;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}.hero .meta{flex-direction:column;align-items:flex-start}.hero .scroll{display:none}.hero .name{transform:translateY(-10%)}}
+</style>
+<header class="hero" id="top">
+  <div class="ph" id="hph"><img src="assets/img/hero.jpg" alt="Nacho Llerandi, retrato con gorra verde sobre fondo negro" fetchpriority="high"></div>
+  <div class="name"><h1 class="disp" id="hname"><span class="l"><span id="hl1">Nacho</span></span><span class="l"><span id="hl2">Llerandi</span></span></h1></div>
+  <div class="meta">
+    <span>DJ / Producer · House · Tech house · Minimal deep tech<br>From Bahía Blanca, Argentina</span>
+    <span class="soc"><a href="https://www.instagram.com/nachollerandi_/" target="_blank" rel="noopener">Instagram</a><a href="https://soundcloud.com/nachollerandi" target="_blank" rel="noopener">SoundCloud</a><a href="https://www.youtube.com/@nachollerandi" target="_blank" rel="noopener">YouTube</a></span>
+  </div>
+  <span class="scroll" aria-hidden="true"></span>
+</header>
+
+<style>
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0}
+.marq .k{padding:0 28px 0 max(20px,5vw);font-size:13px;color:var(--mute);white-space:nowrap;border-right:1px solid var(--line);margin-right:0;background:var(--bg);position:relative;z-index:2}
+.mt{display:flex;width:max-content;will-change:transform}
+.mt span{flex:none;font-family:var(--disp);font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(22px,2.6vw,32px);line-height:1;padding:0 30px;white-space:nowrap;color:#d9d8d2}
+.mt span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--acc);margin-left:60px;vertical-align:middle}
+@media(max-width:600px){.marq{grid-template-columns:minmax(0,1fr)}.marq .k{border:0;padding-bottom:12px}}
+</style>
+<section class="marq" aria-label="Compartió cabina con">
+  <span class="k"><span lang="es">Compartió cabina con</span><span lang="en">Shared the booth with</span></span>
+  <div style="overflow:hidden"><div class="mt" id="mt"></div></div>
+</section>
+
+<style>
+.sets{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,470px);gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw));scroll-padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw))}
+.sets::-webkit-scrollbar{display:none}
+.sc{scroll-snap-align:start;display:block;text-align:left;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;font:inherit}
+.sc .im{position:relative;aspect-ratio:16/10;overflow:hidden;background:#151514;margin-bottom:16px}
+.sc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .8s}
+.sc:hover .im img{transform:scale(1.05)}
+.sc .pl{position:absolute;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;transition:background .5s var(--ease),border-color .5s,transform .6s var(--ease)}
+.sc .pl svg{width:14px;height:14px;fill:#fff;margin-left:2px;transition:fill .4s}
+.sc:hover .pl{background:var(--acc);border-color:var(--acc);transform:scale(1.08)}
+.sc:hover .pl svg{fill:#05130b}
+.sc h3{font-family:var(--disp);font-stretch:70%;font-weight:700;text-transform:uppercase;font-size:clamp(20px,2vw,24px);line-height:1}
+.sc p{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.sc .k{color:var(--acc)}
+.modal{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.94);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.modal.on{opacity:1;pointer-events:auto}
+.modal .box{width:min(980px,100%);transform:translateY(20px);transition:transform .7s var(--ease)}
+.modal.on .box{transform:none}
+.modal .fr{aspect-ratio:16/9;background:#000}
+.modal iframe{width:100%;height:100%;border:0}
+.modal .bar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px;flex-wrap:wrap;font-size:14px}
+</style>
+<section class="band" id="sets">
+  <div class="wrap"><div class="shead"><div data-r><span class="lbl">Live sets</span><h2 class="h2"><span lang="es">En vivo</span><span lang="en">Live</span></h2></div><div class="arrows" data-r><button id="sp" aria-label="Anterior">←</button><button id="sn" aria-label="Siguiente">→</button></div></div></div>
+  <div class="sets" id="sl" data-r></div>
+</section>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video">
+  <div class="box">
+    <div class="fr" id="mf"></div>
+    <div class="bar"><span id="mt2"></span><span style="display:flex;gap:22px"><a class="lnk" id="myt" target="_blank" rel="noopener">YouTube <span class="ar">↗</span></a><button class="lnk" id="mc"><span lang="es">Cerrar</span><span lang="en">Close</span> ✕</button></span></div>
+  </div>
+</div>
+
+<style>
+.vid{position:relative;aspect-ratio:21/9;}
+@media(max-width:600px){.vid{aspect-ratio:4/3}}
+.vid{overflow:hidden;background:#151514}
+.vid video{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.vid .cap{position:absolute;left:max(20px,5vw);bottom:24px;font-size:13.5px;color:#e6e5df;display:flex;align-items:center;gap:10px}
+.vid .cap::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff3b30;animation:bl 1.6s infinite}
+@keyframes bl{50%{opacity:.25}}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(56%,300px);gap:clamp(12px,1.6vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:clamp(14px,2vw,24px);padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw));scroll-padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw));cursor:grab}
+.gal::-webkit-scrollbar{display:none}
+.gal button{scroll-snap-align:start;border:0;padding:0;aspect-ratio:3/4;cursor:zoom-in;background:#151514;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.gal button:hover img{transform:scale(1.05)}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(5,5,5,.96);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-height:84vh;width:auto}
+.lb .bar{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:2px}
+.lb .x{position:absolute;top:16px;right:20px}
+</style>
+<section style="padding-top:0" class="band" id="media">
+  <div class="wrap"><div class="shead"><div data-r><span class="lbl">Media</span><h2 class="h2"><span lang="es">En cabina</span><span lang="en">In the booth</span></h2></div><div class="arrows" data-r><button id="gp" aria-label="Anterior">←</button><button id="gn" aria-label="Siguiente">→</button></div></div></div>
+  <div class="wrap"><div class="vid" data-r="img">
+    <video src="assets/vid/loop-escenario.mp4" poster="assets/vid/loop-escenario.jpg" autoplay muted loop playsinline data-par=".08" aria-label="Nacho Llerandi tocando en vivo"></video>
+    <span class="cap">Live · Bahía Blanca</span>
+  </div></div>
+  <div class="gal" id="gal" data-r></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto">
+  <img id="lbi" alt="">
+  <button class="lnk x" id="lbx"><span lang="es">Cerrar</span><span lang="en">Close</span> ✕</button>
+  <div class="bar arrows"><button id="lbp" aria-label="Anterior">←</button><button id="lbn" aria-label="Siguiente">→</button></div>
+</div>
+
+<style>
+.igs{display:grid;grid-auto-flow:column;grid-auto-columns:min(70%,300px);gap:clamp(12px,1.6vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:start;padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw));scroll-padding-inline:max(20px,calc((100vw - 1180px)/2 + 5vw))}
+.igs::-webkit-scrollbar{display:none}
+.igs>*{scroll-snap-align:start}
+.igt{display:block;color:var(--ink)}
+.igt .im{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#151514;margin-bottom:14px}
+.igt img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),opacity .6s}
+.igt:hover img{transform:scale(1.05)}
+.igt .ic{position:absolute;top:12px;right:12px;width:30px;height:30px;display:grid;place-items:center;color:#fff;filter:drop-shadow(0 1px 6px rgba(0,0,0,.6))}
+.igt .ic svg{width:18px;height:18px;fill:#fff}
+.igt .tx{display:grid;gap:4px}
+.igt .k{font-size:12.5px;color:var(--acc)}
+.igt .t{font-family:var(--disp);font-stretch:70%;font-weight:700;text-transform:uppercase;font-size:20px;line-height:1}
+.igt small{color:var(--mute);font-size:13px}
+</style>
+<section style="padding-top:0" class="band" id="instagram">
+  <div class="wrap"><div class="shead"><div data-r><span class="lbl">Instagram</span><h2 class="h2">@nachollerandi_</h2></div><div style="display:flex;gap:24px;align-items:center" data-r><div class="arrows"><button id="ip" aria-label="Anterior">←</button><button id="in" aria-label="Siguiente">→</button></div><a class="lnk" href="https://www.instagram.com/nachollerandi_/" target="_blank" rel="noopener"><span lang="es">Seguir</span><span lang="en">Follow</span> <span class="ar">↗</span></a></div></div></div>
+  <div class="igs" id="igs" data-r></div>
+</section>
+<style>
+.rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(14px,2vw,28px)}
+.rc{display:block}
+.rc .art{position:relative;aspect-ratio:1;overflow:hidden;background:#151514;margin-bottom:16px}
+.rc .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.rc:hover .art img{transform:scale(1.05)}
+.rc .ph{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(110% 90% at 30% 15%,#173b28,#101010 72%)}
+.rc .ph span{font-family:var(--disp);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(30px,3.4vw,46px);line-height:.85;text-align:center;padding:12px}
+.rc .ph em{display:block;font:500 11.5px/1.4 var(--body);font-style:normal;color:var(--acc);margin-top:10px;text-transform:none}
+.rc .tag{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;background:var(--acc);color:#05130b;padding:5px 8px;font-weight:600}
+.rc h3{font-size:15px;font-weight:500;display:flex;justify-content:space-between;gap:10px}
+.rc h3 .ar{transition:transform .5s var(--ease);color:var(--mute)}
+.rc:hover h3 .ar{transform:translate(3px,-3px);color:var(--ink)}
+.rc p{margin:2px 0 0;color:var(--mute);font-size:13.5px}
+.labs{display:flex;gap:40px;flex-wrap:wrap;align-items:center;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+.labs b{font-weight:500;color:var(--ink)}
+.supp{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
+.supp .k{font-size:13.5px;color:var(--mute)}
+.supp .k b{display:block;color:var(--ink);font-weight:500}
+.supp ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0}
+.supp li{font-family:var(--disp);font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(24px,3vw,38px);line-height:1}
+.supp li::after{content:"/";color:var(--acc);margin:0 14px;font-weight:400}
+.supp li:last-child::after{content:none}
+@media(max-width:900px){.rel{grid-template-columns:repeat(2,minmax(0,1fr))}.supp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section style="padding-top:0" class="band" id="musica">
+  <div class="wrap">
+    <div class="shead"><div data-r><span class="lbl"><span lang="es">Música</span><span lang="en">Music</span></span><h2 class="h2"><span lang="es">Lanzamientos</span><span lang="en">Releases</span></h2></div><a class="lnk" data-r href="https://soundcloud.com/nachollerandi" target="_blank" rel="noopener">SoundCloud <span class="ar">↗</span></a></div>
+    <div class="rel" id="rel"></div>
+    <div class="supp" data-r>
+      <span class="k"><b><span lang="es">Apoyo a "Jumo"</span><span lang="en">Support for "Jumo"</span></b><span lang="es">Descargaron la promo en Center Palace Records</span><span lang="en">Downloaded the promo on Center Palace Records</span></span>
+      <ul><li>Marco Carola</li><li>Paco Osuna</li><li>Solid Grooves</li><li>Diynamic</li><li>Franky Rizardo</li></ul>
+    </div>
+  </div>
+</section>
+<style>
+.bio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px);align-items:center}
+.bio .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#151514}
+.bio .im img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:60% 20%}
+.bio .lead{font-family:var(--disp);font-stretch:85%;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.18;margin:18px 0 22px;text-transform:none}
+.bio p{color:#c9c8c2;margin:0 0 14px;max-width:56ch}
+.bio .full{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s var(--ease)}
+.bio .full.on{grid-template-rows:1fr}
+.bio .full>div{overflow:hidden}
+.bio .full p:first-child{margin-top:8px}
+@media(max-width:800px){.bio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section style="padding-top:0" class="band" id="bio">
+  <div class="wrap">
+    <div class="bio">
+      <div class="im" data-r="img"><img src="assets/img/img_1790.jpg" alt="Nacho Llerandi, retrato" data-par=".06" loading="lazy"></div>
+      <div>
+        <div data-r><span class="lbl">Bio</span><h2 class="h2">Nacho Llerandi</h2></div>
+        <p class="lead" data-r style="--d:.08s"><span lang="es">DJ y productor de Bahía Blanca. Sets progresivos y con sentido musical, del house al minimal y el deep tech.</span><span lang="en">DJ and producer from Bahía Blanca. Progressive, musical sets moving from house to minimal and deep tech.</span></p>
+        <div data-r style="--d:.16s">
+          <p lang="es">Lleva más de cinco años en la escena, con fechas en Bahía Blanca, Buenos Aires, Mar del Plata y Barcelona, y compartió line-up con Richy Ahmed, Jay de Lys, Carlos Alfonsín, Franco Schmidt y Pabels.</p>
+          <p lang="en">With more than five years in the scene, he has played across Bahía Blanca, Buenos Aires, Mar del Plata and Barcelona, sharing line-ups with Richy Ahmed, Jay de Lys, Carlos Alfonsín, Franco Schmidt and Pabels.</p>
+          <div class="full" id="bf"><div>
+            <p lang="es">Como productor, su tema "Jumo" salió por Center Palace Records y su promo la descargaron Marco Carola, Paco Osuna, Solid Grooves, Diynamic y Franky Rizardo. En mayo de 2027 lanza un EP en House Love Records con "The Age" (junto a Thiago), "Bass All Around" (junto a Tomas Caputo) y "Lossi".</p>
+            <p lang="en">As a producer, his track "Jumo" was released on Center Palace Records, and its promo was downloaded by Marco Carola, Paco Osuna, Solid Grooves, Diynamic and Franky Rizardo. In May 2027 he releases an EP on House Love Records featuring "The Age" (with Thiago), "Bass All Around" (with Tomas Caputo) and "Lossi".</p>
+            <p lang="es">Además de tocar, produce eventos: es creador de PANDHORA y de BEM, y suma cinco años de experiencia en sonido, iluminación y producción técnica.</p>
+            <p lang="en">Beyond the booth, he runs events as the founder of PANDHORA and BEM, backed by five years of experience in sound, lighting and technical production.</p>
+          </div></div>
+          <button class="lnk" id="bb" aria-expanded="false" aria-controls="bf"><span class="t1"><span lang="es">Leer más</span><span lang="en">Read more</span></span><span class="t2" hidden><span lang="es">Leer menos</span><span lang="en">Read less</span></span> <span class="ar">↓</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.dates .row{position:relative;display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,220px) 30px;gap:8px 24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .6s var(--ease)}
+.dates .row::before{content:"";position:absolute;inset:0 -16px;background:#141413;opacity:0;transition:opacity .5s;z-index:-1}
+.dates .row:hover{padding-left:14px}.dates .row:hover::before{opacity:1}
+.dates .row:first-child{border-top:1px solid var(--line)}
+.dates .d{color:var(--mute);font-size:13.5px;font-variant-numeric:tabular-nums}
+.dates .e{font-family:var(--disp);font-stretch:70%;font-weight:700;text-transform:uppercase;font-size:clamp(20px,2.2vw,26px);line-height:1}
+.dates .w{font-size:13.5px;color:var(--acc)}
+.dates .c{font-size:13.5px;color:#c9c8c2}
+.dates .go{color:var(--mute);transition:transform .6s var(--ease),color .3s}
+.dates .row:hover .go{transform:translateX(4px);color:var(--ink)}
+.dates .next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:34px;color:var(--mute);font-size:14px}
+@media(max-width:700px){.dates .row{grid-template-columns:minmax(0,1fr) auto}.dates .d{grid-column:1/-1}.dates .go{display:none}}
+</style>
+<section style="padding-top:0" class="band dates" id="fechas">
+  <div class="wrap">
+    <div class="shead"><div data-r><span class="lbl"><span lang="es">Fechas</span><span lang="en">Dates</span></span><h2 class="h2"><span lang="es">Fechas destacadas</span><span lang="en">Selected dates</span></h2></div></div>
+    <div id="dl"></div>
+    <div class="next" data-r><span><span lang="es">Agenda abierta para 2027.</span><span lang="en">Booking open for 2027.</span></span><a class="lnk" href="#booking"><span lang="es">Consultar fecha</span><span lang="en">Check availability</span> <span class="ar">↗</span></a></div>
+  </div>
+</section>
+
+
+<style>
+.prom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line)}
+.prom .tx{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:34px}
+.prom p{color:#c9c8c2;margin:16px 0 0;max-width:46ch}
+.prom ul{list-style:none;padding:0;margin:0;columns:2;column-gap:28px;font-size:14px}
+.prom li{padding:10px 0;border-bottom:1px solid var(--line);break-inside:avoid;display:flex;justify-content:space-between;color:#dcdbd5}
+.prom li::after{content:none}
+.prom .dls li{padding:0;display:block}.prom .dls a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;transition:color .3s,padding .5s var(--ease)}.prom .dls a:hover{color:var(--acc);padding-left:6px}.prom .dls .m{color:var(--mute);font-size:13px}
+.prom .acts{display:flex;gap:12px;flex-wrap:wrap}
+.prom .vis{position:relative;min-height:420px;overflow:hidden;border-left:1px solid var(--line);background:#121211}
+.prom .vis .g{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;filter:blur(14px) saturate(.6);opacity:.55;transform:scale(1.05)}
+.prom .vis .g div{background:#222 center/cover}
+.prom .vis .lk{position:absolute;inset:0;display:grid;place-items:center}
+.prom .vis .lk span{width:84px;height:84px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.prom .vis svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.4}
+@media(max-width:820px){.prom{grid-template-columns:minmax(0,1fr)}.prom .vis{min-height:220px;border-left:0;border-top:1px solid var(--line);order:-1}.prom ul{columns:1}}
+</style>
+<section class="band" id="promotores" style="padding-top:0">
+  <div class="wrap">
+    <div class="prom" data-r>
+      <div class="tx">
+        <div>
+          <span class="lbl"><span lang="es">Prensa y promotores</span><span lang="en">Press &amp; promoters</span></span>
+          <h2 class="h2"><span lang="es">Material de prensa</span><span lang="en">Press material</span></h2>
+          <p><span lang="es">Rider y bio para descargar. Las fotos en alta, los logos y los videos para redes están en un Drive: pedí acceso y te lo habilitamos.</span><span lang="en">Rider and bio to download. Hi-res photos, logos and social videos live in a Drive: request access and we'll enable it.</span></p>
+        </div>
+        <ul class="dls">
+          <li><a href="assets/docs/rider-tecnico-nacho-llerandi.pdf" download><span><span lang="es">Rider técnico</span><span lang="en">Technical rider</span></span><span class="m">PDF ↓</span></a></li>
+          <li><a href="assets/docs/bio-nacho-llerandi.pdf" download><span>Bio (ES / EN)</span><span class="m">PDF ↓</span></a></li>
+          <li><a href="https://drive.google.com/drive/folders/1BNDFq5wPw3334d1qxJfNrBhcdPJxlYWS" target="_blank" rel="noopener"><span><span lang="es">Fotos en alta</span><span lang="en">Hi-res photos</span></span><span class="m">Drive ↗</span></a></li>
+          <li><a href="https://drive.google.com/drive/folders/1BNDFq5wPw3334d1qxJfNrBhcdPJxlYWS" target="_blank" rel="noopener"><span><span lang="es">Logos y videos para redes</span><span lang="en">Logos &amp; social videos</span></span><span class="m">Drive ↗</span></a></li>
+        </ul>
+        <div class="acts">
+          <a class="btn acc" href="https://drive.google.com/drive/folders/1BNDFq5wPw3334d1qxJfNrBhcdPJxlYWS" target="_blank" rel="noopener"><span lang="es">Pedir acceso al material</span><span lang="en">Request access</span> <span>↗</span></a>
+          <a class="btn" href="#booking"><span lang="es">Escribir a booking</span><span lang="en">Email booking</span></a>
+        </div>
+      </div>
+      <div class="vis" aria-hidden="true">
+        <div class="g"><div style="background-image:url(assets/img/img_1740.jpg)"></div><div style="background-image:url(assets/img/sur-prod8-482.jpg)"></div><div style="background-image:url(assets/img/img_1769.jpg)"></div><div style="background-image:url(assets/img/pan_pabels-17.jpg)"></div><div style="background-image:url(assets/img/img_1718.jpg)"></div><div style="background-image:url(assets/img/fvck_richy-2.jpg)"></div></div>
+        <div class="lk"><span><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bk{display:grid;gap:28px}
+.bk .mail{font-family:var(--disp);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(40px,8.6vw,124px);line-height:.9;display:inline-flex;align-items:flex-start;gap:.15em;transition:color .5s var(--ease);overflow-wrap:anywhere}
+.bk .mail .ar{font-size:.5em;transition:transform .7s var(--ease)}
+.bk .mail:hover{color:var(--acc)}
+.bk .mail:hover .ar{transform:translate(6px,-6px)}
+.bk .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding-top:24px;font-size:14px}
+.bk .cols span{display:block;color:var(--mute);font-size:13px;margin-bottom:4px}
+.bk .cols a:hover{color:var(--acc)}
+@media(max-width:700px){.bk .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="booking" style="padding-top:0">
+  <div class="wrap bk">
+    <div data-r><span class="lbl">Booking · Worldwide</span></div>
+    <a class="mail" href="mailto:nachollerandi@gmail.com" data-r><span>nachollerandi<br>@gmail.com</span><span class="ar">↗</span></a>
+    <div class="cols" data-r>
+      <div><span><span lang="es">Contrataciones</span><span lang="en">Bookings</span></span><a href="mailto:nachollerandi@gmail.com">nachollerandi@gmail.com</a></div>
+      <div><span><span lang="es">Prensa y colaboraciones</span><span lang="en">Press &amp; collabs</span></span><a href="https://www.instagram.com/nachollerandi_/" target="_blank" rel="noopener">Instagram @nachollerandi_</a></div>
+      <div><span><span lang="es">Eventos</span><span lang="en">Events</span></span>PANDHORA · BEM</div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="big" data-r><img src="assets/img/logo-horizontal.png" alt="Nacho Llerandi" loading="lazy"></div>
+    <div class="row"><span>© 2026 Nacho Llerandi</span><span style="display:flex;gap:22px"><a href="https://www.instagram.com/nachollerandi_/" target="_blank" rel="noopener">Instagram</a><a href="https://soundcloud.com/nachollerandi" target="_blank" rel="noopener">SoundCloud</a><a href="https://www.youtube.com/@nachollerandi" target="_blank" rel="noopener">YouTube</a></span><a href="#top"><span lang="es">Volver arriba</span><span lang="en">Back to top</span> ↑</a></div>
+  </div>
+</footer>
+
+<script src="assets/lenis.min.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=(es,en)=>`<span lang="es">${es}</span><span lang="en">${en??es}</span>`;
+const $=id=>document.getElementById(id);
+
+/* portada: foto y nombre se mueven a distinta velocidad y se desvanecen */
+{const ph=$('hph'),hn=$('hname'),l1=$('hl1'),l2=$('hl2'),hero=document.querySelector('.hero');
+ const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let ticking=false;
+ const run=()=>{ticking=false;const h=hero.offsetHeight,y=Math.min(Math.max(scrollY,0),h),p=y/h;
+  ph.style.transform=`translate3d(0,${(y*.42).toFixed(1)}px,0) scale(${(1+p*.12).toFixed(4)})`;
+  ph.style.opacity=(1-p*1.1).toFixed(3);
+  hn.style.transform=`translate3d(0,${(y*.12).toFixed(1)}px,0)`;
+  hn.style.opacity=Math.max(0,1-p*1.6).toFixed(3);
+  l1.parentElement.style.transform=`translate3d(${(-p*22).toFixed(2)}vw,0,0)`;
+  l2.parentElement.style.transform=`translate3d(${(p*22).toFixed(2)}vw,0,0)`;
+  hn.style.letterSpacing=(p*.06).toFixed(4)+'em';};
+ if(!red){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(run)}},{passive:true});run();}
+}
+
+/* marquee: velocidad que acompaña el scroll */
+const names=['Richy Ahmed','Jay de Lys','Carlos Alfonsín','Franco Schmidt','Pabels'];
+const one=names.map(n=>`<span>${esc(n)}</span>`).join('');
+const mt=$('mt');mt.innerHTML=one+one+one;
+let mx=0,boost=0,lastS=scrollY;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tick=()=>{const s=scrollY;boost+=Math.min(Math.abs(s-lastS),60)*.04;lastS=s;boost*=.92;mx-=(.45+boost);const w=mt.scrollWidth/3;if(-mx>=w)mx+=w;mt.style.transform=`translate3d(${mx}px,0,0)`;requestAnimationFrame(tick)};
+if(!reduce)requestAnimationFrame(tick);
+
+const dates=[
+  {d:'13.03.2026',e:'BEM × FVCK',w:L('Set completo en video','Full set on video'),c:'Bahía Blanca, AR'},
+  {d:'2026',e:'FVCK',w:L('con Richy Ahmed','with Richy Ahmed'),c:'Bahía Blanca, AR'},
+  {d:'2026',e:'PANDHORA',w:L('con Pabels','with Pabels'),c:'Argentina'},
+  {d:'2026',e:'ARCHIVE 001',w:L('con Lukson y Agus Martínez','with Lukson & Agus Martínez'),c:'Barcelona, ES'},
+  {d:'2025',e:'Post Carlos Alfonsín',w:L('Set de cierre','Closing set'),c:'Argentina'},
+];
+$('dl').innerHTML=dates.map((x,i)=>`<div class="row" data-r style="--d:${i*.06}s"><span class="d">${esc(x.d)}</span><span style="display:grid;gap:6px"><span class="e">${esc(x.e)}</span><span class="w">${x.w}</span></span><span class="c">${esc(x.c)}</span><span class="go">→</span></div>`).join('');
+
+const rel=[
+  {t:'Jumo',l:'Center Palace Records · 2026',img:'assets/img/cover-jumo.jpg',u:'https://soundcloud.com/centerpalacerecords/nacho-llerandi-jumo'},
+  {t:'House Love EP',ph:'House<br>Love',sub:'The Age · Bass All Around · Lossi',l:'House Love Records · '+L('Mayo 2027','May 2027'),tag:L('Próximamente','Coming soon'),u:null},
+  {t:'Sidney',l:'Original mix · 2026',img:'assets/img/cover-sidney.jpg',u:'https://soundcloud.com/nachollerandi/sidney-nacho-llerandi'},
+  {t:'Nessia',l:'Original mix · 2026',img:'assets/img/cover-nessia.jpg',u:'https://soundcloud.com/nachollerandi/nacho-llerandi-nessia'},
+  {t:'Groodance',l:'Original mix · 2026',img:'assets/img/cover-groodance.jpg',u:'https://soundcloud.com/nachollerandi/groodance'},
+  {t:'Altia',l:'Original mix · 2026',img:'assets/img/cover-altia.jpg',u:'https://soundcloud.com/nachollerandi/altias'},
+  {t:'Valtent',l:'Original mix',img:'assets/img/cover-valtent.jpg',u:null},
+  {t:'Festa',l:'Original mix · 2026',u:'https://soundcloud.com/nachollerandi/festa'},
+];
+$('rel').innerHTML=rel.map((r,i)=>{const tag=r.u?'a':'div';return `<${tag} class="rc" data-r style="--d:${i*.08}s" ${r.u?`href="${esc(r.u)}" target="_blank" rel="noopener"`:''}>
+  <div class="art"><div class="ph"><span>${r.ph||esc(r.t)}${r.sub?`<em>${esc(r.sub)}</em>`:''}</span></div>${r.img?`<img src="${esc(r.img)}" alt="Portada de ${esc(r.t)}" loading="lazy" onerror="this.remove()">`:''}${r.tag?`<span class="tag">${r.tag}</span>`:''}</div>
+  <h3>${esc(r.t)}${r.u?'<span class="ar">↗</span>':''}</h3><p>${r.l}</p></${tag}>`}).join('');
+
+const sets=[
+  {id:'ow4X4suCIJ8',t:'BEM × FVCK',s:'Bahía Blanca · 13.03.2026 · 1 h',img:'assets/img/sur-prod8-497.jpg',k:'Live set'},
+  {id:'-GORAv1zpFs',t:'ARCHIVE 001',s:L('Barcelona · con Lukson y Agus Martínez','Barcelona · with Lukson & Agus Martínez'),img:'assets/img/set-cabina.jpg',k:'Live set'},
+  {id:'ZWGTvCn_bs0',t:'PANDHORA · Margarita',s:'Damn Bless B2B Iriarte B2B Nacho Llerandi',img:'assets/img/set-margarita.jpg',k:'B2B'},
+  {id:'Tsm_az729ng',t:'Beatlab Sessions',s:L('Entrevista','Interview'),img:'assets/img/sur-prod8-478.jpg',k:L('Entrevista','Interview')},
+];
+$('sl').innerHTML=sets.map((x,i)=>`<button class="sc" data-i="${i}"><span class="im" style="display:block"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></span><h3>${esc(x.t)}</h3><p><span class="k">${x.k}</span> · ${x.s}</p></button>`).join('');
+
+const modal=$('modal'),mf=$('mf');
+const L2=()=>window.SITE.lenis();
+const openSet=i=>{const x=sets[i];mf.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&rel=0" title="${esc(x.t)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;$('mt2').textContent=x.t;$('myt').href='https://www.youtube.com/watch?v='+encodeURIComponent(x.id);modal.classList.add('on');L2()&&L2().stop();$('mc').focus()};
+const closeSet=()=>{modal.classList.remove('on');setTimeout(()=>mf.innerHTML='',400);L2()&&L2().start()};
+let dragged=false;
+$('sl').addEventListener('click',e=>{if(dragged)return;const b=e.target.closest('.sc');if(b)openSet(+b.dataset.i)});
+$('mc').onclick=closeSet;modal.addEventListener('click',e=>{if(e.target===modal)closeSet()});
+
+/* carruseles: flechas + arrastre con el mouse */
+const slide=(el,d)=>{const c=el.firstElementChild;const w=c?c.getBoundingClientRect().width+20:300;el.scrollBy({left:d*w,behavior:'smooth'})};
+const drag=el=>{let down=false,sx=0,sl=0;el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;dragged=false;sx=e.clientX;sl=el.scrollLeft;el.style.scrollSnapType='none';el.style.cursor='grabbing'});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4)dragged=true;el.scrollLeft=sl-dx});
+  addEventListener('pointerup',()=>{if(!down)return;down=false;el.style.cursor='';el.style.scrollSnapType='';setTimeout(()=>dragged=false,50)});};
+['sl','gal','igs'].forEach(id=>drag($(id)));
+$('sp').onclick=()=>slide($('sl'),-1);$('sn').onclick=()=>slide($('sl'),1);
+
+const pics=['sur-prod8-498','fvck_richy-2','pan_pabels-17','sur-prod8-482','fvck_richy-4','sur-prod8-532','pan_pabels-19','sur-prod8-483','img_1718','img_1769'];
+const gal=$('gal');
+gal.innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="Ver foto ${i+1}"><img src="assets/img/${p}.jpg" alt="" ${i<4?'':'loading="lazy"'}></button>`).join('');
+const lb=$('lb'),lbi=$('lbi');let cur=0;
+const show=i=>{cur=(i+pics.length)%pics.length;lbi.src=`assets/img/${pics[cur]}.jpg`;lb.classList.add('on');L2()&&L2().stop()};
+const hide=()=>{lb.classList.remove('on');L2()&&L2().start()};
+gal.addEventListener('click',e=>{if(dragged)return;const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+$('lbx').onclick=hide;$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)hide()});
+$('gp').onclick=()=>slide(gal,-1);$('gn').onclick=()=>slide(gal,1);
+
+const ig=[
+  {u:'https://www.instagram.com/reel/DfqUnRiBZj-/',k:'Reel',t:'Jumo',s:L('12 nov 2026 · Lanzamiento','12 Nov 2026 · Release'),img:'assets/img/cover-jumo.jpg'},
+  {u:'https://www.instagram.com/p/Dfsi_yTDzUS/',k:'Center Palace Records',t:'Jumo out now',s:'13 nov 2026',img:'assets/img/sur-prod8-497.jpg'},
+  {u:'https://www.instagram.com/reel/DWZ8nDkB6zz/',k:'Reel',t:'FVCK',s:'27 mar 2026',img:'assets/img/ig-fvck.jpg'},
+  {u:'https://www.instagram.com/p/DbWlsN0iHu9/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'28 jul 2026',img:'assets/img/img_1769.jpg'},
+  {u:'https://www.instagram.com/reel/DbJNmBLsxpm/',k:'Reel',t:'PANDHORA',s:'23 jul 2026',img:'assets/img/set-margarita.jpg'},
+  {u:'https://www.instagram.com/p/DaQ47NZiHa-/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'1 jul 2026',img:'assets/img/img_1790.jpg'},
+];
+const reelI='<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg>',photoI='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+$('igs').innerHTML=ig.map(x=>`<a class="igt" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="im"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="ic">${x.k==='Reel'?reelI:photoI}</span></span><span class="tx"><span class="k">${x.k}</span><span class="t">${esc(x.t)}</span><small>${x.s}</small></span></a>`).join('');
+$('ip').onclick=()=>slide($('igs'),-1);$('in').onclick=()=>slide($('igs'),1);
+
+const bb=$('bb'),bf=$('bf');
+bb.onclick=()=>{const on=bf.classList.toggle('on');bb.setAttribute('aria-expanded',on);bb.querySelector('.t1').hidden=on;bb.querySelector('.t2').hidden=!on;bb.querySelector('.ar').textContent=on?'↑':'↓'};
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(modal.classList.contains('on'))closeSet();if(lb.classList.contains('on'))hide();window.SITE.closeMenu()}
+  if(lb.classList.contains('on')){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)}
+});
+}
+</script>
+</body>
+</html>
