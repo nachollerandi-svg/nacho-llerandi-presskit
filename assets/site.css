@@ -68,3 +68,4 @@ html.js [data-r=img].in{clip-path:inset(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js [data-r]{opacity:1!important;transform:none!important;clip-path:none!important}}
 @media(max-width:600px){.shead{grid-template-columns:minmax(0,1fr)}.shead .arrows,.shead [data-r]>.arrows{display:none}.nav .side .lnk{display:none}}
 .rule{height:1px;border:0;background:var(--line);margin:0}
+@media(max-width:700px){.nav.solid{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);background:rgba(11,11,10,.82)}}

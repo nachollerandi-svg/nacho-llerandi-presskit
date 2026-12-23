@@ -10,6 +10,8 @@
 <meta property="og:description" content="House · Tech house · Minimal deep tech. From Bahía Blanca, Argentina.">
 <meta property="og:image" content="assets/img/img_1764.jpg">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/w/hero-1200.webp" imagesrcset="assets/img/w/hero-800.webp 800w, assets/img/w/hero-1200.webp 1200w, assets/img/w/hero-l.webp 1467w" imagesizes="(max-width:700px) 100vw, 67vh" fetchpriority="high">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -51,7 +53,7 @@
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,.5),transparent 22%,transparent 60%,#0b0b0a 98%);pointer-events:none}
 .hero .name{position:absolute;z-index:2;left:0;right:0;top:57%;transform:translateY(-40%);text-align:center;pointer-events:none}
 .hero h1{font-size:clamp(78px,min(21vw,30svh),330px);line-height:.82;color:var(--acc);will-change:transform,opacity}
-.hero h1 .l{display:block;overflow:hidden;padding:.03em 0}
+.hero h1 .l{display:block;overflow:hidden;padding:.03em 0;will-change:transform}
 .hero h1 .l>span{display:block;animation:up 1.5s var(--ease) both;will-change:transform}
 .hero h1 .l+.l>span{animation-delay:.12s}
 @keyframes up{from{transform:translateY(105%)}to{transform:none}}
@@ -66,7 +68,7 @@
 @media(max-width:700px){.hero .ph img{width:100%;object-fit:cover;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}.hero .meta{flex-direction:column;align-items:flex-start}.hero .scroll{display:none}.hero .name{transform:translateY(-10%)}}
 </style>
 <header class="hero" id="top">
-  <div class="ph" id="hph"><img src="assets/img/hero.jpg" alt="Nacho Llerandi, retrato con gorra verde sobre fondo negro" fetchpriority="high"></div>
+  <div class="ph" id="hph"><img src="assets/img/w/hero-1200.webp" srcset="assets/img/w/hero-800.webp 800w, assets/img/w/hero-1200.webp 1200w, assets/img/w/hero-l.webp 1467w" sizes="(max-width:700px) 100vw, 67vh" width="1467" height="2200" alt="Nacho Llerandi, retrato con gorra verde sobre fondo negro" fetchpriority="high" decoding="async"></div>
   <div class="name"><h1 class="disp" id="hname"><span class="l"><span id="hl1">Nacho</span></span><span class="l"><span id="hl2">Llerandi</span></span></h1></div>
   <div class="meta">
     <span>DJ / Producer · House · Tech house · Minimal deep tech<br>From Bahía Blanca, Argentina</span>
@@ -143,7 +145,7 @@
 <section style="padding-top:0" class="band" id="media">
   <div class="wrap"><div class="shead"><div data-r><span class="lbl">Media</span><h2 class="h2"><span lang="es">En cabina</span><span lang="en">In the booth</span></h2></div><div class="arrows" data-r><button id="gp" aria-label="Anterior">←</button><button id="gn" aria-label="Siguiente">→</button></div></div></div>
   <div class="wrap"><div class="vid" data-r="img">
-    <video src="assets/vid/loop-escenario.mp4" poster="assets/vid/loop-escenario.jpg" autoplay muted loop playsinline data-par=".08" aria-label="Nacho Llerandi tocando en vivo"></video>
+    <video id="vloop" src="assets/vid/loop-escenario.mp4" poster="assets/vid/loop-escenario.webp" preload="none" muted loop playsinline data-par=".08" aria-label="Nacho Llerandi tocando en vivo"></video>
     <span class="cap">Live · Bahía Blanca</span>
   </div></div>
   <div class="gal" id="gal" data-r></div>
@@ -223,7 +225,7 @@
 <section style="padding-top:0" class="band" id="bio">
   <div class="wrap">
     <div class="bio">
-      <div class="im" data-r="img"><img src="assets/img/img_1790.jpg" alt="Nacho Llerandi, retrato" data-par=".06" loading="lazy"></div>
+      <div class="im" data-r="img"><img src="assets/img/w/img_1790-640.webp" srcset="assets/img/w/img_1790-640.webp 640w, assets/img/w/img_1790-l.webp 1067w" sizes="(max-width:820px) 90vw, 40vw" alt="Nacho Llerandi, retrato" data-par=".06" loading="lazy" decoding="async"></div>
       <div>
         <div data-r><span class="lbl">Bio</span><h2 class="h2">Nacho Llerandi</h2></div>
         <p class="lead" data-r style="--d:.08s"><span lang="es">DJ y productor de Bahía Blanca. Sets progresivos y con sentido musical, del house al minimal y el deep tech.</span><span lang="en">DJ and producer from Bahía Blanca. Progressive, musical sets moving from house to minimal and deep tech.</span></p>
@@ -275,8 +277,7 @@
 .prom .dls li{padding:0;display:block}.prom .dls a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;transition:color .3s,padding .5s var(--ease)}.prom .dls a:hover{color:var(--acc);padding-left:6px}.prom .dls .m{color:var(--mute);font-size:13px}
 .prom .acts{display:flex;gap:12px;flex-wrap:wrap}
 .prom .vis{position:relative;min-height:420px;overflow:hidden;border-left:1px solid var(--line);background:#121211}
-.prom .vis .g{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;filter:blur(14px) saturate(.6);opacity:.55;transform:scale(1.05)}
-.prom .vis .g div{background:#222 center/cover}
+.prom .vis .g{position:absolute;inset:-20px;background:url(assets/img/w/prom-blur.webp) center/cover;opacity:.55}
 .prom .vis .lk{position:absolute;inset:0;display:grid;place-items:center}
 .prom .vis .lk span{width:84px;height:84px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .prom .vis svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.4}
@@ -303,7 +304,7 @@
         </div>
       </div>
       <div class="vis" aria-hidden="true">
-        <div class="g"><div style="background-image:url(assets/img/img_1740.jpg)"></div><div style="background-image:url(assets/img/sur-prod8-482.jpg)"></div><div style="background-image:url(assets/img/img_1769.jpg)"></div><div style="background-image:url(assets/img/pan_pabels-17.jpg)"></div><div style="background-image:url(assets/img/img_1718.jpg)"></div><div style="background-image:url(assets/img/fvck_richy-2.jpg)"></div></div>
+        <div class="g"></div>
         <div class="lk"><span><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span></div>
       </div>
     </div>
@@ -347,30 +348,39 @@
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const L=(es,en)=>`<span lang="es">${es}</span><span lang="en">${en??es}</span>`;
 const $=id=>document.getElementById(id);
+const pic=(n,sz)=>`src="assets/img/w/${n}-640.webp" srcset="assets/img/w/${n}-640.webp 640w, assets/img/w/${n}-l.webp 1280w" sizes="${sz}" decoding="async"`;
 
-/* portada: foto y nombre se mueven a distinta velocidad y se desvanecen */
-{const ph=$('hph'),hn=$('hname'),l1=$('hl1'),l2=$('hl2'),hero=document.querySelector('.hero');
+/* portada: foto y nombre se mueven a distinta velocidad y se desvanecen (solo transform y opacity) */
+{const ph=$('hph'),hn=$('hname'),w1=$('hl1').parentElement,w2=$('hl2').parentElement,hero=document.querySelector('.hero');
  const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
- let ticking=false;
- const run=()=>{ticking=false;const h=hero.offsetHeight,y=Math.min(Math.max(scrollY,0),h),p=y/h;
-  ph.style.transform=`translate3d(0,${(y*.42).toFixed(1)}px,0) scale(${(1+p*.12).toFixed(4)})`;
-  ph.style.opacity=(1-p*1.1).toFixed(3);
-  hn.style.transform=`translate3d(0,${(y*.12).toFixed(1)}px,0)`;
-  hn.style.opacity=Math.max(0,1-p*1.6).toFixed(3);
-  l1.parentElement.style.transform=`translate3d(${(-p*22).toFixed(2)}vw,0,0)`;
-  l2.parentElement.style.transform=`translate3d(${(p*22).toFixed(2)}vw,0,0)`;
-  hn.style.letterSpacing=(p*.06).toFixed(4)+'em';};
- if(!red){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(run)}},{passive:true});run();}
+ let hh=hero.offsetHeight,lastP=-1;
+ if(!red){
+  window.SITE.onMeasure(()=>{hh=hero.offsetHeight});
+  window.SITE.onFrame(yy=>{const yc=Math.min(Math.max(yy,0),hh),p=yc/hh;if(p===lastP||(p>=1&&lastP>=1))return;lastP=p;
+   ph.style.transform=`translate3d(0,${(yc*.42).toFixed(1)}px,0) scale(${(1+p*.12).toFixed(4)})`;
+   ph.style.opacity=Math.max(0,1-p*1.1).toFixed(3);
+   hn.style.transform=`translate3d(0,${(yc*.12).toFixed(1)}px,0)`;
+   hn.style.opacity=Math.max(0,1-p*1.6).toFixed(3);
+   const sx=(1+p*.08).toFixed(4);
+   w1.style.transform=`translate3d(${(-p*22).toFixed(2)}vw,0,0) scaleX(${sx})`;
+   w2.style.transform=`translate3d(${(p*22).toFixed(2)}vw,0,0) scaleX(${sx})`;});
+ }
 }
 
-/* marquee: velocidad que acompaña el scroll */
+/* video: se descarga y reproduce solo cuando está en pantalla */
+{const v=$('vloop');if(v){v.muted=true;window.SITE.whileVisible(v,()=>{const pr=v.play();pr&&pr.catch(()=>{})},()=>v.pause(),'300px')}}
+
+/* marquee: velocidad que acompaña el scroll, en pausa fuera de pantalla */
 const names=['Richy Ahmed','Jay de Lys','Carlos Alfonsín','Franco Schmidt','Pabels'];
 const one=names.map(n=>`<span>${esc(n)}</span>`).join('');
 const mt=$('mt');mt.innerHTML=one+one+one;
-let mx=0,boost=0,lastS=scrollY;
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tick=()=>{const s=scrollY;boost+=Math.min(Math.abs(s-lastS),60)*.04;lastS=s;boost*=.92;mx-=(.45+boost);const w=mt.scrollWidth/3;if(-mx>=w)mx+=w;mt.style.transform=`translate3d(${mx}px,0,0)`;requestAnimationFrame(tick)};
-if(!reduce)requestAnimationFrame(tick);
+{const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let mx=0,boost=0,w=mt.scrollWidth/3,run=false,lt=0;
+ window.SITE.onMeasure(()=>{w=mt.scrollWidth/3});
+ const tick=t=>{if(!run)return;const dt=lt?Math.min(t-lt,50)/16.67:1;lt=t;
+  const v=Math.abs(window.SITE.velocity());boost+=Math.min(v,60)*.04*dt;boost*=Math.pow(.92,dt);
+  mx-=(.45+boost)*dt;if(-mx>=w)mx+=w;mt.style.transform=`translate3d(${mx.toFixed(2)}px,0,0)`;requestAnimationFrame(tick)};
+ if(!reduce)window.SITE.whileVisible(mt,()=>{if(!run){run=true;lt=0;requestAnimationFrame(tick)}},()=>{run=false},'100px');}
 
 const dates=[
   {d:'13.03.2026',e:'BEM × FVCK',w:L('Set completo en video','Full set on video'),c:'Bahía Blanca, AR'},
@@ -382,26 +392,26 @@ const dates=[
 $('dl').innerHTML=dates.map((x,i)=>`<div class="row" data-r style="--d:${i*.06}s"><span class="d">${esc(x.d)}</span><span style="display:grid;gap:6px"><span class="e">${esc(x.e)}</span><span class="w">${x.w}</span></span><span class="c">${esc(x.c)}</span><span class="go">→</span></div>`).join('');
 
 const rel=[
-  {t:'Jumo',l:'Center Palace Records · 2026',img:'assets/img/cover-jumo.jpg',u:'https://soundcloud.com/centerpalacerecords/nacho-llerandi-jumo'},
+  {t:'Jumo',l:'Center Palace Records · 2026',img:'cover-jumo',u:'https://soundcloud.com/centerpalacerecords/nacho-llerandi-jumo'},
   {t:'House Love EP',ph:'House<br>Love',sub:'The Age · Bass All Around · Lossi',l:'House Love Records · '+L('Mayo 2027','May 2027'),tag:L('Próximamente','Coming soon'),u:null},
-  {t:'Sidney',l:'Original mix · 2026',img:'assets/img/cover-sidney.jpg',u:'https://soundcloud.com/nachollerandi/sidney-nacho-llerandi'},
-  {t:'Nessia',l:'Original mix · 2026',img:'assets/img/cover-nessia.jpg',u:'https://soundcloud.com/nachollerandi/nacho-llerandi-nessia'},
-  {t:'Groodance',l:'Original mix · 2026',img:'assets/img/cover-groodance.jpg',u:'https://soundcloud.com/nachollerandi/groodance'},
-  {t:'Altia',l:'Original mix · 2026',img:'assets/img/cover-altia.jpg',u:'https://soundcloud.com/nachollerandi/altias'},
-  {t:'Valtent',l:'Original mix',img:'assets/img/cover-valtent.jpg',u:null},
+  {t:'Sidney',l:'Original mix · 2026',img:'cover-sidney',u:'https://soundcloud.com/nachollerandi/sidney-nacho-llerandi'},
+  {t:'Nessia',l:'Original mix · 2026',img:'cover-nessia',u:'https://soundcloud.com/nachollerandi/nacho-llerandi-nessia'},
+  {t:'Groodance',l:'Original mix · 2026',img:'cover-groodance',u:'https://soundcloud.com/nachollerandi/groodance'},
+  {t:'Altia',l:'Original mix · 2026',img:'cover-altia',u:'https://soundcloud.com/nachollerandi/altias'},
+  {t:'Valtent',l:'Original mix',img:'cover-valtent',u:null},
   {t:'Festa',l:'Original mix · 2026',u:'https://soundcloud.com/nachollerandi/festa'},
 ];
 $('rel').innerHTML=rel.map((r,i)=>{const tag=r.u?'a':'div';return `<${tag} class="rc" data-r style="--d:${i*.08}s" ${r.u?`href="${esc(r.u)}" target="_blank" rel="noopener"`:''}>
-  <div class="art"><div class="ph"><span>${r.ph||esc(r.t)}${r.sub?`<em>${esc(r.sub)}</em>`:''}</span></div>${r.img?`<img src="${esc(r.img)}" alt="Portada de ${esc(r.t)}" loading="lazy" onerror="this.remove()">`:''}${r.tag?`<span class="tag">${r.tag}</span>`:''}</div>
+  <div class="art"><div class="ph"><span>${r.ph||esc(r.t)}${r.sub?`<em>${esc(r.sub)}</em>`:''}</span></div>${r.img?`<img ${pic(r.img,'(max-width:700px) 45vw, 280px')} alt="Portada de ${esc(r.t)}" loading="lazy" onerror="this.remove()">`:''}${r.tag?`<span class="tag">${r.tag}</span>`:''}</div>
   <h3>${esc(r.t)}${r.u?'<span class="ar">↗︎</span>':''}</h3><p>${r.l}</p></${tag}>`}).join('');
 
 const sets=[
-  {id:'ow4X4suCIJ8',t:'BEM × FVCK',s:'Bahía Blanca · 13.03.2026 · 1 h',img:'assets/img/sur-prod8-497.jpg',k:'Live set'},
-  {id:'-GORAv1zpFs',t:'ARCHIVE 001',s:L('Barcelona · con Lukson y Agus Martínez','Barcelona · with Lukson & Agus Martínez'),img:'assets/img/set-cabina.jpg',k:'Live set'},
-  {id:'ZWGTvCn_bs0',t:'PANDHORA · Margarita',s:'Damn Bless B2B Iriarte B2B Nacho Llerandi',img:'assets/img/set-margarita.jpg',k:'B2B'},
-  {id:'Tsm_az729ng',t:'Beatlab Sessions',s:L('Entrevista','Interview'),img:'assets/img/sur-prod8-478.jpg',k:L('Entrevista','Interview')},
+  {id:'ow4X4suCIJ8',t:'BEM × FVCK',s:'Bahía Blanca · 13.03.2026 · 1 h',img:'sur-prod8-497',k:'Live set'},
+  {id:'-GORAv1zpFs',t:'ARCHIVE 001',s:L('Barcelona · con Lukson y Agus Martínez','Barcelona · with Lukson & Agus Martínez'),img:'set-cabina',k:'Live set'},
+  {id:'ZWGTvCn_bs0',t:'PANDHORA · Margarita',s:'Damn Bless B2B Iriarte B2B Nacho Llerandi',img:'set-margarita',k:'B2B'},
+  {id:'Tsm_az729ng',t:'Beatlab Sessions',s:L('Entrevista','Interview'),img:'sur-prod8-478',k:L('Entrevista','Interview')},
 ];
-$('sl').innerHTML=sets.map((x,i)=>`<button class="sc" data-i="${i}"><span class="im" style="display:block"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></span><h3>${esc(x.t)}</h3><p><span class="k">${x.k}</span> · ${x.s}</p></button>`).join('');
+$('sl').innerHTML=sets.map((x,i)=>`<button class="sc" data-i="${i}"><span class="im" style="display:block"><img ${pic(x.img,'(max-width:700px) 70vw, 340px')} alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></span><h3>${esc(x.t)}</h3><p><span class="k">${x.k}</span> · ${x.s}</p></button>`).join('');
 
 const modal=$('modal'),mf=$('mf');
 const L2=()=>window.SITE.lenis();
@@ -421,9 +431,9 @@ $('sp').onclick=()=>slide($('sl'),-1);$('sn').onclick=()=>slide($('sl'),1);
 
 const pics=['sur-prod8-498','fvck_richy-2','pan_pabels-17','sur-prod8-482','fvck_richy-4','sur-prod8-532','pan_pabels-19','sur-prod8-483','img_1718','img_1769'];
 const gal=$('gal');
-gal.innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="Ver foto ${i+1}"><img src="assets/img/${p}.jpg" alt="" ${i<4?'':'loading="lazy"'}></button>`).join('');
+gal.innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="Ver foto ${i+1}"><img ${pic(p,'(max-width:700px) 56vw, 300px')} alt="" loading="lazy"></button>`).join('');
 const lb=$('lb'),lbi=$('lbi');let cur=0;
-const show=i=>{cur=(i+pics.length)%pics.length;lbi.src=`assets/img/${pics[cur]}.jpg`;lb.classList.add('on');L2()&&L2().stop()};
+const show=i=>{cur=(i+pics.length)%pics.length;lbi.src=`assets/img/w/${pics[cur]}-l.webp`;lb.classList.add('on');L2()&&L2().stop()};
 const hide=()=>{lb.classList.remove('on');L2()&&L2().start()};
 gal.addEventListener('click',e=>{if(dragged)return;const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 $('lbx').onclick=hide;$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
@@ -431,15 +441,15 @@ lb.addEventListener('click',e=>{if(e.target===lb)hide()});
 $('gp').onclick=()=>slide(gal,-1);$('gn').onclick=()=>slide(gal,1);
 
 const ig=[
-  {u:'https://www.instagram.com/reel/DfqUnRiBZj-/',k:'Reel',t:'Jumo',s:L('12 nov 2026 · Lanzamiento','12 Nov 2026 · Release'),img:'assets/img/cover-jumo.jpg'},
-  {u:'https://www.instagram.com/p/Dfsi_yTDzUS/',k:'Center Palace Records',t:'Jumo out now',s:'13 nov 2026',img:'assets/img/sur-prod8-497.jpg'},
-  {u:'https://www.instagram.com/reel/DWZ8nDkB6zz/',k:'Reel',t:'FVCK',s:'27 mar 2026',img:'assets/img/ig-fvck.jpg'},
-  {u:'https://www.instagram.com/p/DbWlsN0iHu9/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'28 jul 2026',img:'assets/img/img_1769.jpg'},
-  {u:'https://www.instagram.com/reel/DbJNmBLsxpm/',k:'Reel',t:'PANDHORA',s:'23 jul 2026',img:'assets/img/set-margarita.jpg'},
-  {u:'https://www.instagram.com/p/DaQ47NZiHa-/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'1 jul 2026',img:'assets/img/img_1790.jpg'},
+  {u:'https://www.instagram.com/reel/DfqUnRiBZj-/',k:'Reel',t:'Jumo',s:L('12 nov 2026 · Lanzamiento','12 Nov 2026 · Release'),img:'cover-jumo'},
+  {u:'https://www.instagram.com/p/Dfsi_yTDzUS/',k:'Center Palace Records',t:'Jumo out now',s:'13 nov 2026',img:'sur-prod8-497'},
+  {u:'https://www.instagram.com/reel/DWZ8nDkB6zz/',k:'Reel',t:'FVCK',s:'27 mar 2026',img:'ig-fvck'},
+  {u:'https://www.instagram.com/p/DbWlsN0iHu9/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'28 jul 2026',img:'img_1769'},
+  {u:'https://www.instagram.com/reel/DbJNmBLsxpm/',k:'Reel',t:'PANDHORA',s:'23 jul 2026',img:'set-margarita'},
+  {u:'https://www.instagram.com/p/DaQ47NZiHa-/',k:L('Foto','Photo'),t:'Nacho Llerandi',s:'1 jul 2026',img:'img_1790'},
 ];
 const reelI='<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg>',photoI='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
-$('igs').innerHTML=ig.map(x=>`<a class="igt" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="im"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="ic">${x.k==='Reel'?reelI:photoI}</span></span><span class="tx"><span class="k">${x.k}</span><span class="t">${esc(x.t)}</span><small>${x.s}</small></span></a>`).join('');
+$('igs').innerHTML=ig.map(x=>`<a class="igt" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="im"><img ${pic(x.img,'(max-width:700px) 60vw, 280px')} alt="" loading="lazy"><span class="ic">${x.k==='Reel'?reelI:photoI}</span></span><span class="tx"><span class="k">${x.k}</span><span class="t">${esc(x.t)}</span><small>${x.s}</small></span></a>`).join('');
 $('ip').onclick=()=>slide($('igs'),-1);$('in').onclick=()=>slide($('igs'),1);
 
 const bb=$('bb'),bf=$('bf');
